@@ -19,7 +19,7 @@
             "open_issues": 495,
             "owner": "ionic-team",
             "repo": "ionic-framework",
-            "stars": 52772,
+            "stars": 52775,
             "topics": [
               "angular",
               "capacitor",
@@ -55,11 +55,11 @@
             "id": 7530570,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:55:52Z",
-            "open_issues": 39,
+            "last_commit": "2026-11-28T18:33:04Z",
+            "open_issues": 42,
             "owner": "appium",
             "repo": "appium",
-            "stars": 22270,
+            "stars": 22269,
             "topics": [
               "android",
               "appium",
@@ -89,7 +89,7 @@
             "open_issues": 86,
             "owner": "Polymer",
             "repo": "polymer",
-            "stars": 21997,
+            "stars": 21996,
             "topics": []
           },
           "first_seen": "2026-08-28T22:29:46.573Z"
@@ -150,7 +150,7 @@
             "open_issues": 70,
             "owner": "theos",
             "repo": "theos",
-            "stars": 4953,
+            "stars": 4952,
             "topics": [
               "build-system",
               "ios",
@@ -341,7 +341,7 @@
             "open_issues": 495,
             "owner": "ionic-team",
             "repo": "ionic-framework",
-            "stars": 52772,
+            "stars": 52775,
             "topics": [
               "angular",
               "capacitor",
@@ -377,11 +377,11 @@
             "id": 7530570,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:55:52Z",
-            "open_issues": 39,
+            "last_commit": "2026-11-28T18:33:04Z",
+            "open_issues": 42,
             "owner": "appium",
             "repo": "appium",
-            "stars": 22270,
+            "stars": 22269,
             "topics": [
               "android",
               "appium",
@@ -411,7 +411,7 @@
             "open_issues": 58,
             "owner": "go-sql-driver",
             "repo": "mysql",
-            "stars": 15297,
+            "stars": 15296,
             "topics": [
               "database",
               "go",
@@ -439,7 +439,7 @@
             "open_issues": 70,
             "owner": "theos",
             "repo": "theos",
-            "stars": 4953,
+            "stars": 4952,
             "topics": [
               "build-system",
               "ios",
@@ -546,7 +546,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:29:03.797Z",
+    "last_updated": "2026-11-28T20:23:24.842Z",
     "original_repository_info": {
       "archived": false,
       "description": ":octocat: Curated list of GitHub Issues and Pull Requests templates",
